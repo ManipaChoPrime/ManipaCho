@@ -28,3 +28,26 @@
 ### 10/11/2026
 
 - Tentative de création d'un [traceur de rayon](../RayTracer) pour valider les fronts d'onde selon les configurations envisagées
+
+### 13/11/2026
+
+- [Excitation finale](../Mes_recherches/Excitation_arriere/Excitation_arriere_VF.md)
+- [Quote finale Lesker](../Orders_et_setup/Commandes/Lesker/SQ31-0048699-2.pdf), commande passée par Yannick.
+
+### 16/11/2026 
+
+- [Questions](../Articles/Delicacy/Questions%20Delicacy.md) sur le PDF de DELICACY
+
+### 17-18-19 :
+
+- Manip
+    - Ranger et faire de la place
+    - Descente à vide : [Comment faire](../Experimental/Pompe_vide/Comment_faire_le_vide.md) et [combien de temps ça prend](../Experimental/Pompe_vide/Historique_descente_a_vide.md)
+
+### 20/11/2026 : 
+
+- Réception d'un [colis thorlabs](../Orders_et_setup/Commandes)
+
+### 24/11/2026 :
+
+- Fin de l'alignement du collimateur et du [téléscope](../Experimental/Excitation_arriere/Alignement/Telescope/Alignement_telescope.md)
