@@ -1,16 +1,25 @@
-# ManipaCho
+# Alignement du collimateur maison : 
 
-## Labbook
+## Composants :
 
-- Le fichier [Labbook.md](Labbook.md) contient le cahier de manip de la manip : c'est mon calendrier pour savoir quand a été fait quoi.
+- [L'adaptateur de fin de fibre](https://www.thorlabs.com/item/SM1FCA2) 
+- [Doublet achromatique convergent](https://www.thorlabs.com/item/AC254-040-B) de focale 40mm
 
-## Driver
+## Alignement :
 
-- Le dossier [Driver](/Drivers) contient les différents drivers écrit pour communiquer aux instruments
+- Pour aligner le faisceau dans les tubes :
+    - On commence par mettre la lentille (doublet CV) en butée
+    - On positionne l'adaptateur dans l'autre tube
+    - On envoie le laser He-Ne collimaté dans l'adaptateur
+    - On vérifie l'afocalité du système :
+        - Si le rayon est convergent, la distance entre les 2 optiques est trop grande
+        - Si le rayon est divergent, la distance entre les 2 optiques est trop courte
+    - En pratique, on envoie le faisceau sur le mur du fond pour tester
 
-## Orders_et_setup
+## Réglage fin :
 
-- Le dossier [Commandes](/Orders_et_setup/Commandes) contient les bons de commande relatif à la manip
-- Le dossier [Inventaire_setup](/Orders_et_setup/Inventaire_setup) contient un excel qui récapitule tous les éléments achetés pour la manip
-
-
+- On utilise la "shear plate" :
+    - On positionne le faisceau sur la shear plate. 
+        - Si les interférences vont de en haut à gauche vers en bas à droite, le faisceau est toujours divergent ![alt text](image-1.png)
+        - Si elles vont de en bas à gauche à en haut à droite, le faisceau est convergent ![alt text](image.png)
+    - On rectifie de la même manière que précédemment

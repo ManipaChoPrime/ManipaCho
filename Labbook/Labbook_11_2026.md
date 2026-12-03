@@ -50,4 +50,10 @@
 
 ### 24/11/2026 :
 
-- Fin de l'alignement du collimateur et du [téléscope](../Experimental/Excitation_arriere/Alignement/Telescope/Alignement_telescope.md)
+- Fin de l'alignement du [collimateur](../Experimental/Excitation_arriere/Alignement/Collimateur_maison/Alignement_collimateur.md) et du [téléscope](../Experimental/Excitation_arriere/Alignement/Telescope/Alignement_telescope.md)
+
+### 25/11/2026 :
+
+- J'ai taillé la pièce de IdealVaccum en fer à cheval pour quelle accueille la vitre de Lesker. 
+
+- Vide avec la grande et la petite vitre. 
